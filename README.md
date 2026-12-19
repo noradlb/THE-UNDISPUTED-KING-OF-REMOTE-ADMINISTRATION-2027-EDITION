@@ -152,6 +152,29 @@ The **complete source code** is available for purchase, allowing developers to r
 
 ---
 
+🧬 Evolution & Heritage
+Alpha RAT is the result of a successful merge and evolution of Silver Rat, S500, and Cyrex Rat into a single, unified beast — featuring a completely rewritten communication socket built entirely from scratch with zero detectable fingerprints across all major antivirus engines.
+
+Full Memory Operation
+Fileless Presence — Everything runs exclusively in RAM; absolutely nothing is written to the hard disk
+
+Eliminated Stability Issues — All memory and stability issues from Silver Rat and S500 have been resolved
+
+Zero-Signature FUD
+100% Zero-Signature — Written entirely from the ground up with zero malware signature
+
+No Behavior Alerts — Triggers no antivirus behavior alerts during installation
+
+Complete AV Bypass — Effortlessly bypasses major security solutions including Windows Defender, Avira, Avast, AVG, and more
+
+90%+ AV Bypass — Generated payload bypasses over 90% of top-tier antivirus engines out of the box
+
+Flawless Persistence
+Never Lose Connections — Access remains intact even after a system reboot
+
+Startup Persistence — Reliable persistence mechanisms
+---
+
 ## 📞 Contact
 
 **Authorized Administrators Only**
