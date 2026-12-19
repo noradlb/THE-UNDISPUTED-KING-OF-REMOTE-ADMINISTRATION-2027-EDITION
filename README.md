@@ -28,6 +28,10 @@ A powerful and sophisticated remote administration platform engineered for perfo
   <img src="AlphaRatScreenshot5.png" alt="Alpha RAT Screenshot 5" width="800"/>
 </p>
 
+<p align="center">
+  <img src="AlphaRatScreenshot6.png" alt="Alpha RAT Screenshot 6" width="800"/>
+</p>
+
 ---
 
 ## 🎥 Video Previews
